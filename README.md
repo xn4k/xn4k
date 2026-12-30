@@ -21,7 +21,7 @@ Software developer based in Cologne, Germany. I build practical applications, se
 | :-- | :-- |
 | **[Hermes](https://github.com/xn4k/hermes)** | Local command center with Vue 3, Go, Docker, PostgreSQL, news feeds and multi-model weather charts. |
 | **[ISOBAR](https://github.com/xn4k/WeatherApp)** | Weather application comparing forecast models and visualizing uncertainty, not pretending predictions are guarantees. |
-| **[DevPage](https://github.com/xn4k/DevPage)** | Developer portfolio, hidden terminal, and a live security research lab. |
+| **[DevPage](https://mikhaildevrov.web.app/)** | Developer portfolio, hidden terminal, and a live security research lab. |
 
 ### `> htb --profile`
 
